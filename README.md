@@ -138,13 +138,17 @@ An ATS-focused resume platform featuring:
 
 ---
 
-## <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="30"/> CONTRIBUTION ACTIVITY
+
+<h2 align="center">📈 Contribution Activity</h2>
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AshishGangwar-123&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity"/>
-
+  <img
+    src="https://github-act-graph.rodriaum.com/graph?username=AshishGangwar-123&theme=tokyo-night&hide_border=true&area=true"
+    width="100%"
+    alt="Ashish's GitHub Contribution Activity"
+  />
 </div>
+
 
 ---
 
