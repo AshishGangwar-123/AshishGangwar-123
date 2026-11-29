@@ -1,16 +1,30 @@
-## Hi there 👋
 
-<!--
-**AshishGangwar-123/AshishGangwar-123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Ashish Kumar 👋
 
-Here are some ideas to get you started:
+### Python Developer | GenAI & Agentic AI Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 B.Tech Information Technology Student  
+💻 Building Web Applications with Python & FastAPI  
+🤖 Exploring Generative AI, LangChain & Agentic AI  
+🚀 Interested in AI Automation and Open Source
+
+### 🛠️ Tech Stack
+
+- Languages: Python, Java, C, JavaScript
+- Backend: FastAPI, Flask
+- Frontend: HTML, CSS, JavaScript, React
+- AI/ML: LangChain, NumPy, Pandas
+- Database: PostgreSQL, MySQL
+- Tools: Git, GitHub, VS Code
+
+### 🚀 Featured Projects
+
+- ATSCraft – ATS Resume Analyzer & Resume Builder
+- AI-powered applications and automation tools
+- Full Stack Web Development Projects
+
+### 📫 Connect With Me
+
+- LinkedIn: YOUR_LINKEDIN_URL
+- Portfolio: YOUR_PORTFOLIO_URL
+- Email: YOUR_EMAIL
