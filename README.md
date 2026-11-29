@@ -22,33 +22,57 @@
 
 ---
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30"/> ABOUT ME
 
-<img align="right" alt="Coding Animation" width="300" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif"/>
+<h2 align="center">
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32"/>
+  𝐀𝐁𝐎𝐔𝐓 𝐌𝐄
+</h2>
 
-🎓 **B.Tech Information Technology Student**
+<table border="0">
+<tr>
+<td width="62%" valign="center">
 
-💻 Python Backend Developer
+<h3>✨ 𝐖𝐡𝐨 𝐀𝐦 𝐈 ?</h3>
 
-🤖 Exploring Generative AI & Agentic AI
+▹ 𝗕.𝗧𝗲𝗰𝗵 𝗜𝗻𝗳𝗼𝗿𝗺𝗮𝘁𝗶𝗼𝗻 𝗧𝗲𝗰𝗵𝗻𝗼𝗹𝗼𝗴𝘆 𝗦𝘁𝘂𝗱𝗲𝗻𝘁
 
-⚡ Building applications using Python & FastAPI
+▹ 𝗣𝘆𝘁𝗵𝗼𝗻 𝗕𝗮𝗰𝗸𝗲𝗻𝗱 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿
 
-🧠 Exploring LangChain and intelligent AI agents
+▹ 𝗘𝘅𝗽𝗹𝗼𝗿𝗶𝗻𝗴 𝗚𝗲𝗻𝗲𝗿𝗮𝘁𝗶𝘃𝗲 𝗔𝗜 & 𝗔𝗴𝗲𝗻𝘁𝗶𝗰 𝗔𝗜
 
-🌐 Interested in Full Stack Web Development
+▹ 𝗕𝘂𝗶𝗹𝗱𝗶𝗻𝗴 𝗔𝗽𝗽𝗹𝗶𝗰𝗮𝘁𝗶𝗼𝗻𝘀 𝘄𝗶𝘁𝗵 𝗣𝘆𝘁𝗵𝗼𝗻 & 𝗙𝗮𝘀𝘁𝗔𝗣𝗜
 
-🚀 Passionate about AI Automation and real-world problem solving
+▹ 𝗘𝘅𝗽𝗹𝗼𝗿𝗶𝗻𝗴 𝗟𝗮𝗻𝗴𝗖𝗵𝗮𝗶𝗻 & 𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝘁 𝗔𝗜 𝗔𝗴𝗲𝗻𝘁𝘀
 
-🌱 Always learning, building and experimenting!
+▹ 𝗜𝗻𝘁𝗲𝗿𝗲𝘀𝘁𝗲𝗱 𝗶𝗻 𝗙𝘂𝗹𝗹 𝗦𝘁𝗮𝗰𝗸 𝗪𝗲𝗯 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗺𝗲𝗻𝘁
 
-<br clear="right"/>
+▹ 𝗣𝗮𝘀𝘀𝗶𝗼𝗻𝗮𝘁𝗲 𝗮𝗯𝗼𝘂𝘁 𝗔𝗜 𝗔𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝗼𝗻 & 𝗥𝗲𝗮𝗹-𝗪𝗼𝗿𝗹𝗱 𝗣𝗿𝗼𝗯𝗹𝗲𝗺 𝗦𝗼𝗹𝘃𝗶𝗻𝗴
 
----
+▹ 𝗔𝗹𝘄𝗮𝘆𝘀 𝗟𝗲𝗮𝗿𝗻𝗶𝗻𝗴, 𝗕𝘂𝗶𝗹𝗱𝗶𝗻𝗴 & 𝗘𝘅𝗽𝗲𝗿𝗶𝗺𝗲𝗻𝘁𝗶𝗻𝗴
 
-## <img src="https://media.giphy.com/media/juua9i2c2fA0AIp2iq/giphy.gif" width="30"/> TECH ARSENAL
+
+</td>
+
+<td width="38%" align="center" valign="center">
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"
+     width="290"
+     alt="Developer Coding Animation"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/💜-BUILDING%20THE%20FUTURE-7B2FF7?style=for-the-badge"/>
+
+</td>
+</tr>
+</table>
 
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2&section=header&width=100%"/>
+
+</div>
+
 
 ### 💻 Programming Languages
 
