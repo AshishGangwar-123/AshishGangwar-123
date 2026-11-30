@@ -45,14 +45,14 @@
   />
 </div>
 
-- 🎓 B.Tech Information Technology Student
-- 🐍 Python Backend Developer
-- 🤖 Exploring Generative AI & Agentic AI
-- ⚡ Building applications with Python & FastAPI
-- 🔗 Exploring LangChain and intelligent AI agents
-- 🌐 Interested in Full Stack Development
-- ⚙️ Passionate about AI Automation
-- 💡 Turning creative ideas into practical solutions
+-  B.Tech Information Technology Student
+-  Python Backend Developer
+-  Exploring Generative AI & Agentic AI
+-  Building applications with Python & FastAPI
+-  Exploring LangChain and intelligent AI agents
+-  Interested in Full Stack Development
+-  Passionate about AI Automation
+-  Turning creative ideas into practical solutions
 
 ---
 
@@ -60,23 +60,23 @@
 
 <div align="center">
 
-### 💻 PROGRAMMING LANGUAGES
+###  PROGRAMMING LANGUAGES
 
 <img src="https://skillicons.dev/icons?i=python,java,c,js,ts&theme=dark"/>
 
-### 🎨 FRONTEND
+###  FRONTEND
 
 <img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark"/>
 
-### ⚙️ BACKEND
+###  BACKEND
 
 <img src="https://skillicons.dev/icons?i=fastapi,flask&theme=dark"/>
 
-### 🗄️ DATABASES
+###  DATABASES
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark"/>
 
-### 🧠 AI & DATA
+###  AI & DATA
 
 <img src="https://img.shields.io/badge/LangChain-00D9FF?style=for-the-badge&logo=chainlink&logoColor=black"/>
 <img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge&logo=openai&logoColor=white"/>
@@ -97,12 +97,12 @@
 
 | MISSION | OBJECTIVE |
 |:---|:---|
-| 🤖 Generative AI | LLMs & AI Applications |
-| 🧠 Agentic AI | Intelligent Agents & Workflows |
-| ⚡ Backend | Python, FastAPI & REST APIs |
-| 🔗 AI Frameworks | LangChain & LangGraph |
-| ⚙️ Automation | Smart Business Automation |
-| 🌐 Web Development | Full Stack Applications |
+|  Generative AI | LLMs & AI Applications |
+|  Agentic AI | Intelligent Agents & Workflows |
+|  Backend | Python, FastAPI & REST APIs |
+|  AI Frameworks | LangChain & LangGraph |
+|  Automation | Smart Business Automation |
+|  Web Development | Full Stack Applications |
 
 </div>
 
