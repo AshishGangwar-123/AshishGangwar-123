@@ -146,18 +146,15 @@ An ATS-focused resume platform featuring:
 
 ---
 
-## <img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="30"/> GITHUB STATISTICS
+## 📊 GitHub Statistics
 
 <div align="center">
+  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=AshishGangwar-123&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AshishGangwar-123&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AshishGangwar-123&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshishGangwar-123&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=AshishGangwar-123&theme=tokyonight&hide_border=true"/>
-
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=AshishGangwar-123&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
