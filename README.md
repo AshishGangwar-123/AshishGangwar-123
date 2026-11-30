@@ -1,14 +1,14 @@
- 
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050510,40:10105C,75:00D9FF,100:8A2BE2&text=ASHISH%20KUMAR&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=PYTHON%20%7C%20GENAI%20%7C%20AGENTIC%20AI&descAlignY=59&descSize=19&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:050510,20:17175E,45:4B1D95,70:0077FF,100:00E5FF&text=ASHISH%20KUMAR&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=PYTHON%20%7C%20GENAI%20%7C%20AGENTIC%20AI&descAlignY=59&descSize=20&animation=fadeIn" width="100%" alt="Ashish Kumar - Developer"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=850&lines=Initializing+Developer+Profile...;Hey!+I'm+Ashish+Kumar;Python+Backend+Developer;Exploring+GenAI+%26+Agentic+AI;Building+Intelligent+Applications;Turning+Ideas+Into+Reality" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=850&lines=Hey!+I'm+Ashish+Kumar;Python+Backend+Developer;Exploring+GenAI+%26+Agentic+AI;Building+Intelligent+Applications;Turning+Ideas+Into+Reality" alt="Typing SVG"/>
 
 <br/>
 
 <img src="https://img.shields.io/badge/STATUS-ALWAYS%20BUILDING-00D9FF?style=for-the-badge&labelColor=080816"/>
-<img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL%20INTELLIGENCE-8A2BE2?style=for-the-badge&labelColor=080816"/>
+<img src="https://img.shields.io/badge/FOCUS-GENERATIVE%20AI-8A2BE2?style=for-the-badge&labelColor=080816"/>
+<img src="https://img.shields.io/badge/MODE-LEARN%20%7C%20BUILD%20%7C%20INNOVATE-FF4DAD?style=for-the-badge&labelColor=080816"/>
 
 <br/><br/>
 
@@ -25,33 +25,34 @@
 
 <div align="center">
 
-### `> SYSTEM INITIALIZED_`
+## `⚡ SYSTEM BOOT SEQUENCE`
 
-<img src="https://media.giphy.com/media/oEI9uBYSzLpBK/giphy.gif" width="75%" alt="Matrix-inspired animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=1800&pause=500&color=00E5FF&center=true&vCenter=true&width=650&lines=%3E+Initializing+Developer+Environment...;%3E+Loading+Python+Modules...;%3E+Connecting+AI+Systems...;%3E+Activating+Agentic+Workflows...;%3E+SYSTEM+ONLINE+%E2%9C%93" alt="Animated System Loader"/>
+
+<img src="https://img.shields.io/badge/CORE%20SYSTEM-ONLINE-00E5FF?style=for-the-badge&labelColor=080816"/>
+<img src="https://img.shields.io/badge/AI%20MODULE-ACTIVE-8A2BE2?style=for-the-badge&labelColor=080816"/>
+<img src="https://img.shields.io/badge/BUILD%20MODE-ENABLED-FF4DAD?style=for-the-badge&labelColor=080816"/>
 
 </div>
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"/> ABOUT ME
+## 👨‍💻 ABOUT ME
 
-<img align="right" width="290" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Developer coding animation"/>
+<div align="center">
+  <img
+    src="https://img.magnific.com/free-vector/late-night-work-office-table-with-computer-calling-granny-mobile-phone-vector-illustration-busy-employee-woman-overworked-evening-deadline-pressure-management-concept-desktop-top-view_107791-23978.jpg?semt=ais_hybrid&w=740&q=80"
+    width="100%"
+    alt="Developer Workspace"
+  />
+</div>
 
-▹ **B.Tech Information Technology Student**
-
-▹ Python Backend Developer
-
-▹ Exploring Generative AI & Agentic AI
-
-▹ Building applications with Python & FastAPI
-
-▹ Exploring LangChain and intelligent AI agents
-
-▹ Interested in Full Stack Development
-
-▹ Passionate about AI Automation
-
-▹ Turning creative ideas into practical solutions
-
-<br clear="right"/>
+- 🎓 B.Tech Information Technology Student
+- 🐍 Python Backend Developer
+- 🤖 Exploring Generative AI & Agentic AI
+- ⚡ Building applications with Python & FastAPI
+- 🔗 Exploring LangChain and intelligent AI agents
+- 🌐 Interested in Full Stack Development
+- ⚙️ Passionate about AI Automation
+- 💡 Turning creative ideas into practical solutions
 
 ---
 
@@ -59,30 +60,30 @@
 
 <div align="center">
 
-### PROGRAMMING LANGUAGES
+### 💻 PROGRAMMING LANGUAGES
 
 <img src="https://skillicons.dev/icons?i=python,java,c,js,ts&theme=dark"/>
 
-### FRONTEND
+### 🎨 FRONTEND
 
 <img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark"/>
 
-### BACKEND
+### ⚙️ BACKEND
 
 <img src="https://skillicons.dev/icons?i=fastapi,flask&theme=dark"/>
 
-### DATABASES
+### 🗄️ DATABASES
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark"/>
 
-### AI & DATA
+### 🧠 AI & DATA
 
 <img src="https://img.shields.io/badge/LangChain-00D9FF?style=for-the-badge&logo=chainlink&logoColor=black"/>
 <img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge&logo=openai&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 
-### TOOLS
+### 🛠️ TOOLS
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"/>
 
@@ -115,7 +116,7 @@
 <img src="https://img.shields.io/badge/ATSCraft-ATS%20Resume%20Platform-00D9FF?style=for-the-badge&logo=rocket&logoColor=black"/>
 </a>
 
-### ATSCraft.in
+### 🚀 ATSCraft.in
 
 An ATS-focused resume platform.
 
@@ -150,11 +151,21 @@ An ATS-focused resume platform.
 
 ---
 
-## `> CONTRIBUTION_MATRIX`
+## `> LIVE_CONTRIBUTION_MATRIX`
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AshishGangwar-123&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity"/>
+<img src="https://ghchart.xqsit94.in/dark:00D9FF/AshishGangwar-123" width="100%" alt="GitHub Contribution Calendar - Live Public Activity"/>
+
+<br/>
+
+<sub>Contribution calendar generated from GitHub profile activity.</sub>
+
+<br/><br/>
+
+<a href="https://github.com/AshishGangwar-123">
+<img src="https://img.shields.io/badge/VIEW%20LIVE%20GITHUB%20ACTIVITY-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
 </div>
 
@@ -174,7 +185,7 @@ An ATS-focused resume platform.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/AshishGangwar-123/AshishGangwar-123/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/AshishGangwar-123/AshishGangwar-123/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
 </div>
 
@@ -206,6 +217,8 @@ An ATS-focused resume platform.
 
 **CODE. CREATE. INNOVATE. REPEAT.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050510,40:10105C,75:00D9FF,100:8A2BE2&height=140&section=footer" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=500&lines=See+you+in+the+next+commit...;Keep+building+something+awesome!" alt="Footer Animation"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050510,25:17175E,50:4B1D95,75:0077FF,100:00E5FF&height=150&section=footer" width="100%" alt="Footer"/>
 
 </div>
